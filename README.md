@@ -1,2 +1,9 @@
 # snhu-cs320-portfolio
-Portfolio for CS320 - Software Test, Automation QA
+## How can I ensure that my code, program, or software is functional and secure?
+I can make sure my software is functional and secure by testing it throughout development instead of waiting until the end. Throughout this course, I created unit tests to verify that the contact service met the requirements and handled invalid data properly. These tests helped catch defects early and confirmed that the application worked as intended. Security was also improved through validation rules that prevented invalid information from being stored. Using testing, input validation, and code reviews together helps create software that is both reliable and secure.
+
+## How do I interpret user needs and incorporate them into a program?
+I interpret user needs by reviewing the requirements and turning them into features and rules within the software. For these assignments, the requirements defined things like field length limits and required values for contact information. I incorporated those requirements by adding validation checks and writing tests to make sure they worked correctly. The testing process helped confirm that the software behaved the way the user and project requirements expected.
+
+## How do I approach designing software?
+I approach software design by first understanding the problem and identifying what the software needs to accomplish. From there, I break the problem into smaller pieces and give each class a specific responsibility. In Project One, I separated the contact data from the service that manages contacts, which made the code easier to organize and test. I also used unit testing throughout development to verify functionality and catch defects early. This approach helps me create software that's organized, maintainable, and meets the project requirements.
